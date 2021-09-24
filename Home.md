@@ -6,7 +6,7 @@ https://github.com/kelseyhightower/kubernetes-the-hard-way
 - Controlplains and etcd
 - Workers nodes and addons 
 
-## Protect nodes from cluster users and also cluster-admin
+## Protect nodes from cluster users including cluster-admin
 - Overviews
 - Pod security policy
 - Validating(Mutating) webhook configuration
