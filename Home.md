@@ -12,3 +12,6 @@ https://github.com/kelseyhightower/kubernetes-the-hard-way
 - [Validating webhook](https://github.com/ryo-watanabe/k8s-tips/wiki/Protect-nodes---validating-wabhook)
 - [Sonobuoy comformance test](https://github.com/ryo-watanabe/k8s-tips/wiki/Protect-nodes---sonobuoy-comformance-test)
 - [Applied PSP & Summary](https://github.com/ryo-watanabe/k8s-tips/wiki/Protect-nodes---applied-PSP-and-summary)
+
+## Etc. tips
+- NIP certs & ingress
