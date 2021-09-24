@@ -10,5 +10,5 @@ https://github.com/kelseyhightower/kubernetes-the-hard-way
 - [Overviews](https://github.com/ryo-watanabe/k8s-tips/wiki/Protect-nodes---overview)
 - [Pod security policy](https://github.com/ryo-watanabe/k8s-tips/wiki/Protect-nodes---pod-security-policy)
 - [Validating webhook](https://github.com/ryo-watanabe/k8s-tips/wiki/Protect-nodes---validating-wabhook)
-- Sonobuoy comformance test
+- [Sonobuoy comformance test](https://github.com/ryo-watanabe/k8s-tips/wiki/Protect-nodes---sonobuoy-comformance-test)
 - Summary
