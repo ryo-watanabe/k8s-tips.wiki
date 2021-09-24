@@ -14,4 +14,4 @@ https://github.com/kelseyhightower/kubernetes-the-hard-way
 - [Applied PSP & Summary](https://github.com/ryo-watanabe/k8s-tips/wiki/Protect-nodes---applied-PSP-and-summary)
 
 ## Etc. tips
-- NIP certs & ingress
+- [NIP certs & ingress](https://github.com/ryo-watanabe/k8s-tips/wiki/NIP-certs-and-ingress)
