@@ -130,6 +130,6 @@ spec:
   - '*'
 ```
 
-## TODO: Forbidding delete the webhook config
+## TODO: Forbid delete/edit the webhook config
 
-- Validating webhook cannot have the rule for webhook configs, so the webhook app must watch its webhook config by itself.
+- Validating webhook cannot have the rule for webhook configs, so the webhook app must watch and keep its config by itself.
