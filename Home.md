@@ -1,4 +1,4 @@
-## Deploying controlplains with systemd
+## Deploying controlplains with systemd v1.20
 based on:
 https://github.com/kelseyhightower/kubernetes-the-hard-way
 
