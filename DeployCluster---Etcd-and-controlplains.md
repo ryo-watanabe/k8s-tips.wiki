@@ -60,7 +60,7 @@ ETCDCTL_API=3 etcdctl member list \
 [output]
 483d3c6a13117305, started, rootless01m1, https://192.168.10.196:2380, https://192.168.10.196:2379, false
 ```
-# Control Plane
+# Controlplains
 ## Install binaries
 ```
 wget -q --show-progress --https-only --timestamping \
