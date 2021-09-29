@@ -2,7 +2,7 @@
 based on:
 https://github.com/kelseyhightower/kubernetes-the-hard-way
 
-- VMs, tools, certs and configs
+- [VMs, tools, certs & configs](https://github.com/ryo-watanabe/k8s-tips/wiki/DeployCluster---VMs-Tools-Certs-and-Config)
 - Controlplains and etcd
 - Workers nodes and addons 
 
