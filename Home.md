@@ -3,7 +3,7 @@ based on:
 https://github.com/kelseyhightower/kubernetes-the-hard-way
 
 - [VMs, tools, certs & configs](https://github.com/ryo-watanabe/k8s-tips/wiki/DeployCluster---VMs-Tools-Certs-and-Config)
-- Controlplains and etcd
+- [Etcd and controlplains](https://github.com/ryo-watanabe/k8s-tips/wiki/DeployCluster---Etcd-and-controlplains)
 - Workers nodes and addons 
 
 ## Protect nodes from cluster users including cluster-admin
